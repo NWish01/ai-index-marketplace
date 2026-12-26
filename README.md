@@ -13,6 +13,8 @@ codex plugin add ai-index@ai-index
 
 当前 Bridge 使用网站 Bearer Token 绑定 MCP 会话，尚未接入 OAuth 元数据登录。因此插件包不会内置凭证，也不会伪造 OAuth；在 Codex 中复用现有 AI Index MCP 凭证或按本机 MCP 配置完成登录。OAuth 化属于后续版本。
 
+安装后可调用 `ai_index_doctor` 查看 `auth_mode=bearer-session`、`oauth_enabled=false` 和当前会话绑定状态。
+
 ## 包含内容
 
 - `ai-index-use`：统一创作路由入口；
