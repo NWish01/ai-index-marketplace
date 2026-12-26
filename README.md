@@ -5,7 +5,7 @@ AI Index 的 Codex 插件包，位于网站目录之外，用于连接 AI Index 
 ## 安装
 
 ```bash
-codex plugin marketplace add <marketplace-repository> --ref main
+codex plugin marketplace add https://github.com/NWish01/ai-index-marketplace.git --ref main
 codex plugin add ai-index@ai-index
 ```
 
@@ -44,4 +44,4 @@ npm run check
 npm run release:manifest
 ```
 
-仓库中的 CI 会自动执行包校验和 SHA-256 发布清单生成。正式公开发布还需要将本目录推送到你控制的 GitHub 仓库，并把插件元数据中的 `repository` 更新为该仓库地址。
+仓库中的 CI 会自动执行包校验和 SHA-256 发布清单生成。当前正式仓库为 `https://github.com/NWish01/ai-index-marketplace`。
