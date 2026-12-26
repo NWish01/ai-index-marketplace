@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Index 空间调度"
+  short_description: "保持多镜头场景中的站位、轴线和空间连续性"
+  default_prompt: "使用 $script-breakdown-spatial-director 为剧本建立场景坐标、人物站位、镜头轴线和前后镜状态继承规则。"

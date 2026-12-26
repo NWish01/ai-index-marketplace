@@ -1,0 +1,278 @@
+{
+  "format": 1,
+  "plugin": "ai-index",
+  "version": "0.2.0",
+  "created_at": "2026-12-26T15:38:23.087Z",
+  "files": [
+    {
+      "path": ".agents/plugins/marketplace.json",
+      "bytes": 360,
+      "sha256": "5d57c1f02dece9bd44b5d7579aa994021cff1c12131cf9ce1eae1cdc973fe2e3"
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "bytes": 339,
+      "sha256": "234deb2b88803ea9dc73de71289b4bf87ad4a09d8b0804c37b76a335434ac31b"
+    },
+    {
+      "path": "compatibility.json",
+      "bytes": 300,
+      "sha256": "01d085b833dfda166c38a5242a94d3e6711b7017db8b3eb99da3aa958653bbe7"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 203,
+      "sha256": "eb7f120a310402693c3b0f3d450f4e3a57787ba597dd24e8a5741f9c559f4a84"
+    },
+    {
+      "path": "package.json",
+      "bytes": 232,
+      "sha256": "e7e1ce33960cc4bcdcafa2deb030c4a175744f0c85acea58c8072eb1917bd903"
+    },
+    {
+      "path": "plugins/ai-index/.codex-plugin/plugin.json",
+      "bytes": 1152,
+      "sha256": "4d4db4cd6df356dc3b77cc9fa1fc91bbc551fa1232a198d1458cb4a95149b6c9"
+    },
+    {
+      "path": "plugins/ai-index/.mcp.json",
+      "bytes": 149,
+      "sha256": "79ce5041f1c67abc1ac48c3e26acf9d62730c4e4a08dbecb128f66acc9ef4f6b"
+    },
+    {
+      "path": "plugins/ai-index/skills/ai-index-production/agents/openai.yaml",
+      "bytes": 278,
+      "sha256": "3ae5a0756be5363e93ce06ea49a9c14057521c31babcde5a27c000cecc538c10"
+    },
+    {
+      "path": "plugins/ai-index/skills/ai-index-production/SKILL.md",
+      "bytes": 6408,
+      "sha256": "cdb2989619e8b0a99c4ede887cc80dedcc25281a1c778ec35576b8029aec3df8"
+    },
+    {
+      "path": "plugins/ai-index/skills/ai-index-use/agents/openai.yaml",
+      "bytes": 309,
+      "sha256": "c3593fadb24ebf3ecdd5d8501d89d01e106015ea32b54b12d8a0b8e5151e9b90"
+    },
+    {
+      "path": "plugins/ai-index/skills/ai-index-use/SKILL.md",
+      "bytes": 3570,
+      "sha256": "7074e2174e70acb9c7fba7c6054d53fffbd2e67d51358266ec389e154c3996a4"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown-spatial-director/agents/openai.yaml",
+      "bytes": 288,
+      "sha256": "e86722ba4929255321baf70b0c53c2e6e9467dce6ed5e5fcf40732364ef3afa6"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown-spatial-director/README.md",
+      "bytes": 2345,
+      "sha256": "df001b61222d5c8adee0e8fc92133f35a73a8d9d882b0b5d560f6808fd7e56f1"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown-spatial-director/references/spatial-blocking-guide.md",
+      "bytes": 9349,
+      "sha256": "81d97c6bd05000ee9be13adbc8de7559b0e4c3714d2a17c1e7c0464b8f457be6"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown-spatial-director/references/spatial-continuity-engine.md",
+      "bytes": 7405,
+      "sha256": "1b9b51cc09b28f1b65e017c2b82cdb25ee647ac57e8a9045e234925a8cb99e64"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown-spatial-director/references/spatial-templates.md",
+      "bytes": 6608,
+      "sha256": "ba5835fdf85ba70d574cb1a2e2ce15d091d551f3e6b80adf7355973949c7245c"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown-spatial-director/references/worked-example.md",
+      "bytes": 7056,
+      "sha256": "bb07b46390c86a573ee86ea2a141cac22d33d9a16dc150a34fdf124b794c7334"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown-spatial-director/SKILL.md",
+      "bytes": 11642,
+      "sha256": "bf3a40f3cb829c24707a611208de51f6488d437d904079e23f44cb79e503fdd9"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown/agents/openai.yaml",
+      "bytes": 278,
+      "sha256": "dda0fb7007cae045fab2b59eedd7017bc99e80af69bcd4ef26ed6438ae40382f"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown/INSTALL-CODEX.md",
+      "bytes": 12208,
+      "sha256": "899222dd4e45559dc16128e88546cf8d66c98641e389ed5668b8e8b0024fa7c0"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown/references/asset-extraction-guide.md",
+      "bytes": 9490,
+      "sha256": "0004b9ed44e0bb846c58a273fdc14bc8af7e0909e4f4337ff36653b838cef0af"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown/references/asset-variant-guide.md",
+      "bytes": 9801,
+      "sha256": "19f9f6fff63daeb800293b6949414bb2c4b60236c809f145e2f71a8ee637d569"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown/references/codex-execution-protocol.md",
+      "bytes": 6659,
+      "sha256": "a23f33fb212a0a079936f453987e20c174564c1a9d8cda71988665e48b421b3c"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown/references/editing-rules-engine.md",
+      "bytes": 15823,
+      "sha256": "e2982bc2023b09d72a09898ce8d1d54e469777491f56e2be2ed22f1c9ab7d681"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown/references/fight-action-guide.md",
+      "bytes": 18971,
+      "sha256": "16de139b44937224d23112ce4e5861456b3b3223273acc6c08ee6011d7b709b1"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown/references/output-template.md",
+      "bytes": 16954,
+      "sha256": "f2b32f66e63e21ceb138d16767dc3f0c3558b270033f0ac26912c3fb108502b1"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown/references/prompt-writing-guide.md",
+      "bytes": 20816,
+      "sha256": "e8058d064802557a9212a72c4f7d6239e92b794f9fc1833ce673f1e71c10b9df"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown/references/shot-breakdown-guidelines.md",
+      "bytes": 27767,
+      "sha256": "9d208d66e1f2e3ccbb7ce03ccfcde52031f4646d340ef4bc55d2c8aa407a0a00"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown/references/worked-example.md",
+      "bytes": 12609,
+      "sha256": "46c9464e77adec660a615341bed2587b36444f7ced75fd91cab51b11cf463905"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown/scripts/test_validate_breakdown.py",
+      "bytes": 2469,
+      "sha256": "07648f1af7c032356aa6350d80132e6b583829688b8ee13b4886b005e72a892d"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown/scripts/validate_breakdown.py",
+      "bytes": 10929,
+      "sha256": "cea2ff2444ab96e7324183e87f83bcba451db3652d95f5b2ce5dec2be1e0ce58"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-breakdown/SKILL.md",
+      "bytes": 26575,
+      "sha256": "64abf8ad805285586c367353b4f12a8d7643dea2a53f99d7c5323930a3eb4c7b"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-to-assets/adapters/doubao.md",
+      "bytes": 3758,
+      "sha256": "07e32cd38af0dba36f99b3980713c0aa8944948617de642028f59a6d14130beb"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-to-assets/agents/openai.yaml",
+      "bytes": 292,
+      "sha256": "8aa0c2c39879151f7c849fcb5ddac067699f20d5b055fa034757f95fc84de8e7"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-to-assets/references/anchor-schema.md",
+      "bytes": 2219,
+      "sha256": "182a1bb02f2bd410dfb21ed9281a38a1ac7761cfa393ccb0d1d28e10be6745d8"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-to-assets/references/consent-gate.md",
+      "bytes": 2381,
+      "sha256": "a96a7a7d3333868c436d4dff91aef8946760307cf44aff4a14fd0a687945db1f"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-to-assets/references/output-template-asset-index.md",
+      "bytes": 1344,
+      "sha256": "2cd0c680a2839182788b40651add382cc2cac4251feefc5e562e525c5c51938d"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-to-assets/references/output-template-prompt-doc.md",
+      "bytes": 1816,
+      "sha256": "c0613fb021b9b0df9fa18e5b8fe207c74aaeebd7841a765929392d38771523bd"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-to-assets/references/output-template-storyboard.md",
+      "bytes": 2228,
+      "sha256": "516612e810ea07d1c6fcd1c2fc409aecf182fde060cf644fea93edfb63cabbd9"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-to-assets/references/pipeline-overview.md",
+      "bytes": 2932,
+      "sha256": "d3fe15c4c8f8b24cb145aa27843b13c21cd422cd3b8d192e64f8d717fcb55905"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-to-assets/references/prompt-templates-gpt.md",
+      "bytes": 2101,
+      "sha256": "fdfe22e21267850c09be958c81715f0f479aeda246532866862412179ccee48f"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-to-assets/references/prompt-templates-nano-banana.md",
+      "bytes": 1421,
+      "sha256": "02c91fda17ed951f9b554c819e2a3177ae38d01116571c48906b79a79591f28f"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-to-assets/references/prompt-templates-seedream.md",
+      "bytes": 3208,
+      "sha256": "f9f92486a8e7c1f323e0a1202c8eeb850d1aaba58db4c05a1454ef1883b64455"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-to-assets/references/safety-degradation.md",
+      "bytes": 1235,
+      "sha256": "79ec08378efae67b31cb2ee6c2ab3e6490ff17bc7323de014bf2b232aaecd74d"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-to-assets/references/script-breakdown-integration.md",
+      "bytes": 3365,
+      "sha256": "dbb30a94625ce2127d19b5dc3fc7e12f80493a9444d539e5160a1b6c710d5049"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-to-assets/references/text-avoidance.md",
+      "bytes": 1486,
+      "sha256": "088ac572e9b925364939f60842901e1532d1c69ab80e3b879b99c5dadff34702"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-to-assets/scripts/batch_planner.py",
+      "bytes": 1186,
+      "sha256": "333e4f03e05be1f65e0c90010b1c4754846b263778a4bf7a0f2f2ccd87053c0d"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-to-assets/scripts/gen_asset_index.py",
+      "bytes": 2984,
+      "sha256": "9b978849f256ca128e1d0f72ffff8cf65d51547d8759620f247702394385c45d"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-to-assets/scripts/ocr_check.py",
+      "bytes": 1932,
+      "sha256": "03ad8e2d174e9c08c85883ba393d5edc443ba0ac8e403aa53c75035ba335307f"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-to-assets/scripts/verify_breakdown.py",
+      "bytes": 2838,
+      "sha256": "49324f2f89debd0d259651df4660840fed277f74812782063ceccaa8dabbc98c"
+    },
+    {
+      "path": "plugins/ai-index/skills/script-to-assets/SKILL.md",
+      "bytes": 10383,
+      "sha256": "75427df2afdffcf344a1557355972e6e04373fb84ba94d7ba8b6c39b0ffe36ff"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2082,
+      "sha256": "04ea8f500cfe26d6a2803c1bf061087641845c7aec02f57039220870344c2da2"
+    },
+    {
+      "path": "scripts/release-manifest.js",
+      "bytes": 1398,
+      "sha256": "30d1d6ab9e7a59b9de62bce339a3b1446c45cbe686b3f92b71a5873b7f4eca2e"
+    },
+    {
+      "path": "scripts/validate-marketplace.js",
+      "bytes": 2059,
+      "sha256": "b038b7a67536162aade35f3f1cc8e675026d789be7785bf49bc071c36bac46ce"
+    }
+  ]
+}

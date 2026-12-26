@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Index"
+  short_description: "从剧本拆解到资产和视频生成的画布工作流"
+  default_prompt: "使用 $ai-index-use 在 AI Index 中读取项目和模型，拆解剧本，生成并审阅角色场景道具资产，再按确认的预算生成视频并写回画布。"

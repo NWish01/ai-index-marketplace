@@ -1,0 +1,12 @@
+{
+  "plugin": "ai-index",
+  "plugin_version": "0.2.0",
+  "minimum_bridge_version": "1.2.0",
+  "recommended_bridge_version": "1.2.0",
+  "required_tools": [
+    "ai_index_doctor",
+    "ai_index_get_model_input_contract",
+    "ai_index_production"
+  ],
+  "remote_mcp": "https://mcp.ai.357824.com/mcp"
+}

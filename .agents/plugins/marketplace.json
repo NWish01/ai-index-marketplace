@@ -1,0 +1,20 @@
+{
+  "name": "ai-index",
+  "interface": {
+    "displayName": "AI Index"
+  },
+  "plugins": [
+    {
+      "name": "ai-index",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ai-index"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

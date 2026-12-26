@@ -1,0 +1,25 @@
+{
+  "name": "ai-index",
+  "version": "0.2.0",
+  "description": "在 Codex 中使用 AI Index 完成剧本拆解、资产生产、视频生成和画布编排。",
+  "author": {
+    "name": "AI Index"
+  },
+  "repository": "https://mcp.ai.357824.com",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI Index",
+    "shortDescription": "AI Index 画布与剧本到视频生产工作流",
+    "longDescription": "连接 AI Index MCP，在 Codex 中读取项目、解析模型契约、拆解剧本、生成角色场景道具资产、审阅版本、生成视频并写回画布。生产工作流保留预算、幂等、权限、人工审阅和恢复检查点。",
+    "developerName": "AI Index",
+    "category": "Creativity",
+    "capabilities": ["Read", "Write", "Interactive"],
+    "websiteURL": "https://ai.357824.com",
+    "defaultPrompt": [
+      "读取我在 AI Index 中的项目、画布和可用模型",
+      "用剧本拆解和资产生产工作流生成角色、场景、道具图，再生成视频",
+      "检查 AI Index 工作流的任务、预算、素材绑定和画布节点状态"
+    ]
+  },
+  "mcpServers": "./.mcp.json"
+}

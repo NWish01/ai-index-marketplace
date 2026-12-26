@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Index 资产生产"
+  short_description: "把剧本拆解结果整理成角色场景道具资产生产计划"
+  default_prompt: "使用 $script-to-assets 从剧本拆解结果提取角色、场景和道具，整理提示词、参考图和资产调用索引。"

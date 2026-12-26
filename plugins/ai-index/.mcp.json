@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ai-index": {
+      "type": "http",
+      "url": "https://mcp.ai.357824.com/mcp",
+      "tool_timeout_sec": 1200
+    }
+  }
+}

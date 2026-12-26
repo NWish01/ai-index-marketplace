@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Index 剧本拆解"
+  short_description: "提取角色、场景、道具和可生成镜头提示词"
+  default_prompt: "使用 $script-breakdown 拆解我的剧本，输出角色、场景、道具、镜头依赖和图片/视频生成提示词。"
