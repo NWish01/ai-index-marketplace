@@ -11,9 +11,9 @@ codex plugin add ai-index@ai-index
 
 安装后在 Codex 的 MCP 连接管理中完成 AI Index 账号认证。当前 Remote MCP 地址为 `https://mcp.ai.357824.com/mcp`，长视频任务超时设置为 1200 秒。
 
-当前 Bridge 使用网站 Bearer Token 绑定 MCP 会话，尚未接入 OAuth 元数据登录。因此插件包不会内置凭证，也不会伪造 OAuth；在 Codex 中复用现有 AI Index MCP 凭证或按本机 MCP 配置完成登录。OAuth 化属于后续版本。
+云端 MCP 已启用 OAuth Authorization Code + PKCE S256，并保留网站 Bearer Token 兼容。Codex 安装后通过网站登录和授权同意页获取短期 OAuth token；Bridge 将 OAuth token 绑定到 MCP Session，并在服务器端通过受保护的 introspection 端点交换短期网站 API token。Refresh Token 会轮换，重放会撤销整个 token family。
 
-安装后可调用 `ai_index_doctor` 查看 `auth_mode=bearer-session`、`oauth_enabled=false` 和当前会话绑定状态。
+`ai_index_doctor` 返回当前会话的 `auth_mode`、`oauth_enabled` 和绑定状态。旧配置的 Bearer Session 仍可继续使用；新连接优先采用 OAuth。OAuth token 不能直接作为普通网站 API JWT 使用。
 
 ## 包含内容
 

@@ -2,7 +2,7 @@
   "format": 1,
   "plugin": "ai-index",
   "version": "0.2.0",
-  "created_at": "2026-12-26T16:31:10.622Z",
+  "created_at": "2026-12-27T01:54:06.398Z",
   "files": [
     {
       "path": ".agents/plugins/marketplace.json",
@@ -16,8 +16,8 @@
     },
     {
       "path": "compatibility.json",
-      "bytes": 359,
-      "sha256": "81d599c40366137da6342e1b764c4fd45f03b19d4073d042935dab6f94f37afa"
+      "bytes": 380,
+      "sha256": "368a5df16b7c3e81c3acb9ccc24c08e9675adf9387eeac5cc7f0ab5062ce72f6"
     },
     {
       "path": "package-lock.json",
@@ -56,8 +56,8 @@
     },
     {
       "path": "plugins/ai-index/skills/ai-index-use/SKILL.md",
-      "bytes": 3711,
-      "sha256": "a747a196aa03be72892b499caf263187ab10414e43d614606719c31dc4cd9c6d"
+      "bytes": 3733,
+      "sha256": "89101b4e807de050a30146fb552ea3ac3c692b8c36f4c1ad376b237fe322cacd"
     },
     {
       "path": "plugins/ai-index/skills/script-breakdown-spatial-director/agents/openai.yaml",
@@ -261,8 +261,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2165,
-      "sha256": "a53750b5a94a24e05d9fddf82eb9cd989585ff34a2590c2d699feb9e69efc6c0"
+      "bytes": 2371,
+      "sha256": "6223abdc60b3c4f9dd6ce18f74819b911da025b755abfcc06c82f7c2a1c27275"
     },
     {
       "path": "scripts/release-manifest.js",

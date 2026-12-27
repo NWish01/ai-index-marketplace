@@ -11,7 +11,7 @@ description: 在 Codex 中使用 AI Index 完成项目读取、模型发现、�
 
 - 以当前 AI Index MCP 的 `initialize` instructions 和实时工具 schema 为准，不猜模型 ID、项目 ID、参数名或媒体角色。
 - 首先使用 `ai_index_doctor` 检查当前账号和连接状态。
-- 当前认证模式是 `bearer-session`，不是 OAuth。不要声称已经完成 OAuth 登录；不要在对话中索取或回显 Token。
+- 云端支持 OAuth PKCE，并保留 Bearer Session 兼容。先用 `ai_index_doctor` 检查当前实际模式；不要在对话中索取或回显任何 Token。
 - 选择新模型前优先调用 `ai_index_get_model_input_contract`；它返回统一的 `inputContract.model` 和 `parameterSchemas`。旧模型契约仍可用 `ai_index_get_model_contract` 读取。
 - 项目、画布和模型名称必须精确匹配；重名或近似匹配时展示候选，不默认选第一项。
 - 先调用 `ai_index_inspect_production_target` 或 `ai_index_production(action="inspect")`，确认目标和模型能力后再准备工作流。
