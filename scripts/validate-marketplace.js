@@ -13,7 +13,7 @@ const plugin = readJson('plugins/ai-index/.codex-plugin/plugin.json');
 const mcp = readJson('plugins/ai-index/.mcp.json');
 const compatibility = readJson('compatibility.json');
 if (marketplace.plugins?.[0]?.name !== 'ai-index') throw new Error('Marketplace plugin name mismatch');
-if (plugin.name !== 'ai-index' || plugin.version !== '0.2.0') throw new Error('Plugin metadata mismatch');
+if (plugin.name !== 'ai-index' || plugin.version !== '0.3.0') throw new Error('Plugin metadata mismatch');
 if (mcp.mcpServers?.['ai-index']?.url !== 'https://mcp.ai.357824.com/mcp') throw new Error('Remote MCP URL mismatch');
 if (mcp.mcpServers['ai-index'].tool_timeout_sec !== 1200) throw new Error('Long-task timeout is not configured');
 if (compatibility.plugin !== plugin.name || compatibility.plugin_version !== plugin.version) throw new Error('Compatibility metadata does not match plugin metadata');

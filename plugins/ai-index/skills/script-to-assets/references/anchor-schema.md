@@ -2,6 +2,8 @@
 
 锚定字段法：每个资产在拆解时记录"绝对不变"的锚点（身份），出图与变体时只改变指定状态变量。这是跨模型、跨批次保持一致性的核心。
 
+在 AI Index 项目中，按 [ai-index-production 的生产契约](../../ai-index-production/references/production-contract.md) 为角色、场景、道具分配稳定实体 ID。生成结果按版本记录：实体 ID 不因重新生成而改变，新的基准/状态结果使用新的 asset version 和真实媒体 ID。只有用户确认的版本才能作为后续镜头的 canonical reference 或发布为项目变量。
+
 ## 角色锚定表（每个角色一行）
 
 | 字段 | 说明 | 示例 |

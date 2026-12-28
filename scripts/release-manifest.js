@@ -17,7 +17,7 @@ function files(dir) {
     }
     return result;
 }
-const entries = files(root).map(file => path.relative(root, file).split(path.sep).join('/')).filter(relative => !ignored.has(relative) && !ignoredPrefixes.some(prefix => relative.startsWith(prefix))).map(relative => {
+const entries = files(root).map(file => path.relative(root, file).split(path.sep).join('/')).filter(relative => !ignored.has(relative) && !relative.split('/').includes('__pycache__') && !ignoredPrefixes.some(prefix => relative.startsWith(prefix))).map(relative => {
     const hash = crypto.createHash('sha256').update(fs.readFileSync(path.join(root, relative))).digest('hex');
     return { path: relative, bytes: fs.statSync(path.join(root, relative)).size, sha256: hash };
 }).sort((a, b) => a.path.localeCompare(b.path));
