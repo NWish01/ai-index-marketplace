@@ -1,6 +1,6 @@
 {
   "name": "ai-index",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "在 Codex 中使用 AI Index 创建制作工作区、拆解剧本、生产资产和视频并编排画布。",
   "author": {
     "name": "AI Index"
@@ -10,7 +10,7 @@
   "interface": {
     "displayName": "AI Index",
     "shortDescription": "AI Index 画布与剧本到视频生产工作流",
-    "longDescription": "连接 AI Index Remote MCP，在 Codex 中复用或创建项目与资产/镜头画布，管理持久化视觉圣经、资产版本和镜头审阅台账；按当前账号可见且已启用的模型契约拆解剧本、生产角色场景道具、分批生成视频并写回画布。每批按计划 hash 和实时报价确认；逐镜头生成次数可设上限，返工需人工明确请求，不自动重试。",
+    "longDescription": "连接 AI Index Remote MCP，在 Codex 中复用或创建项目与资产/镜头画布，管理项目级持久视觉圣经、资产版本和镜头审阅台账；按当前账号可见且已启用的模型契约拆解剧本、生产角色场景道具、分批生成视频并写回画布。每批按计划 hash 和实时报价确认；逐镜头生成次数可设上限，返工需人工明确请求，不自动重试。",
     "developerName": "AI Index",
     "category": "Creativity",
     "capabilities": ["Read", "Write", "Interactive"],
