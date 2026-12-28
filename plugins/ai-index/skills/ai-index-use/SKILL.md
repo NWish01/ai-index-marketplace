@@ -43,6 +43,9 @@ ai_index_production(action="preview", production_workflow_id="...", selections={
 ai_index_production(action="review", production_workflow_id="...", decision="approve", ...)
 ai_index_production(action="run", production_workflow_id="...", confirm_total_quote_credits=<当前批次精确报价>, confirm_plan_hash="<当前工作流计划哈希>", confirm_paid_generation=true, confirm_canvas_write=true)
 ai_index_production(action="revise_shot", production_workflow_id="...", shot_id="...", revision_key="...", prompt="...")
+ai_index_save_production_contract(production_workflow_id="...", production_contract={...})
+ai_index_get_production_contract(production_workflow_id="...")
+ai_index_record_production_review(production_workflow_id="...", target_id="...", decision="revise", category="...")
 ```
 
 所有生产状态都包含 `protocol_version=ai-index-production.v1`、`state`、`spend`、`next` 和 `recovery`。等待或中断时恢复原工作流；提交结果不确定时先按原幂等键核对，绝不更换幂等键重试。`confirm_total_quote_credits` 是当前批次实时估价的确认，不是常驻的 300 积分额度；计划 hash 改变后必须重新确认。

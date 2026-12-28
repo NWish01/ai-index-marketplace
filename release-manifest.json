@@ -1,8 +1,8 @@
 {
   "format": 1,
   "plugin": "ai-index",
-  "version": "0.3.0",
-  "created_at": "2026-12-28T12:54:25.776Z",
+  "version": "0.4.0",
+  "created_at": "2026-12-28T16:03:55.560Z",
   "files": [
     {
       "path": ".agents/plugins/marketplace.json",
@@ -16,8 +16,8 @@
     },
     {
       "path": "compatibility.json",
-      "bytes": 473,
-      "sha256": "b19728b3c79cc8628dca2dd52b0d41e2ce33d423e7194eba78a233d4c9cbfde6"
+      "bytes": 595,
+      "sha256": "d2ff8477cb13f6fda58a17394db4d5d1c0d09ee94d1580d21287d4639f69c3c2"
     },
     {
       "path": "package-lock.json",
@@ -31,8 +31,8 @@
     },
     {
       "path": "plugins/ai-index/.codex-plugin/plugin.json",
-      "bytes": 1397,
-      "sha256": "3399f1472e230d69cb9981401c8a805ebb57ee19418f5ab936dddac8b923cc5e"
+      "bytes": 1448,
+      "sha256": "22334a31ace18e1ae15fb4bdd2b73da7b601b68ddf724337e0a3ebd20a089cf5"
     },
     {
       "path": "plugins/ai-index/.mcp.json",
@@ -61,8 +61,8 @@
     },
     {
       "path": "plugins/ai-index/skills/ai-index-production/SKILL.md",
-      "bytes": 9402,
-      "sha256": "ed0088a9bbc54ff826e3385457fd98b63dddda75cb7f6d58fcac197017f5caf0"
+      "bytes": 9772,
+      "sha256": "0434ac6afcd871f284817b24e8df32e7ab0bc2d20ec0e06181dcb61afb73c2a9"
     },
     {
       "path": "plugins/ai-index/skills/ai-index-use/agents/openai.yaml",
@@ -71,8 +71,8 @@
     },
     {
       "path": "plugins/ai-index/skills/ai-index-use/SKILL.md",
-      "bytes": 5150,
-      "sha256": "fbf7b34270578f62f62e51d83e557333cadcff709b1e9d75d17ad318a63a51ec"
+      "bytes": 5420,
+      "sha256": "b0fd735b7914ab05d8c2a7a002ef7fd99e7c074ae0b40569e2919a3f00c7bae3"
     },
     {
       "path": "plugins/ai-index/skills/script-breakdown-spatial-director/agents/openai.yaml",
@@ -276,8 +276,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3659,
-      "sha256": "13ff5ff15116604946f15f8caa3998df982bd113431b15fe0cde6f680bddf3e5"
+      "bytes": 4059,
+      "sha256": "c7bc82bdae00140d2b7addf90036e01be4d0dec67c3c1a5e5fe5d9e460ced60a"
     },
     {
       "path": "scripts/release-manifest.js",
@@ -287,7 +287,7 @@
     {
       "path": "scripts/validate-marketplace.js",
       "bytes": 2059,
-      "sha256": "3467d5bc7c9e34a3ad4c1f0c60b58cab2ac27953188b69d793ec2b9c66fd475a"
+      "sha256": "d173a89a5fd7e687522e8e64cf3b6d65223172be1eaf67e0ce381cfa9d0c033e"
     }
   ]
 }
