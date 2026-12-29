@@ -1,8 +1,8 @@
 {
   "plugin": "ai-index",
-  "plugin_version": "0.6.0",
-  "minimum_bridge_version": "1.5.0",
-  "recommended_bridge_version": "1.5.0",
+  "plugin_version": "0.7.0",
+  "minimum_bridge_version": "1.6.0",
+  "recommended_bridge_version": "1.6.0",
   "auth_mode": "oauth-pkce-with-bearer-compatibility",
   "oauth_enabled": true,
   "required_tools": [
@@ -13,7 +13,8 @@
     "ai_index_prepare_production_shot_revision",
     "ai_index_save_production_contract",
     "ai_index_get_production_contract",
-    "ai_index_record_production_review"
+    "ai_index_record_production_review",
+    "ai_index_bind_existing_production_assets"
   ],
   "remote_mcp": "https://mcp.ai.357824.com/mcp"
 }

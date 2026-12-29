@@ -37,7 +37,7 @@ Remote MCP 不能读取本机文件。需要从本机导入素材时，继续使
 
 ## 更新
 
-插件版本和 Skill 元数据随 Marketplace 版本发布。当前源码版本为 `0.6.0`，需要 Bridge `1.5.0` 或更新版本。新建 Codex 任务后先执行 `ai_index_doctor`、`ai_index_get_model_input_contract` 和 `ai_index_production(action="inspect")`；doctor 应确认项目/画布创建和动态生产闸门状态，不要把“工具未注册”误判成项目名称解析失败。
+插件版本和 Skill 元数据随 Marketplace 版本发布。当前源码版本为 `0.7.0`，需要 Bridge `1.6.0` 或更新版本。新建 Codex 任务后先执行 `ai_index_doctor`、`ai_index_get_model_input_contract` 和 `ai_index_production(action="inspect")`；doctor 应确认项目/画布创建和动态生产闸门状态，不要把“工具未注册”误判成项目名称解析失败。
 
 本地包校验：
 
