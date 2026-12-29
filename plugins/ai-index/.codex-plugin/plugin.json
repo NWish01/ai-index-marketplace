@@ -1,6 +1,6 @@
 {
   "name": "ai-index",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "在 Codex 中使用 AI Index 创建制作工作区、拆解剧本、生产资产和视频并编排画布。",
   "author": {
     "name": "AI Index"
